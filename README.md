@@ -1,6 +1,6 @@
-# CryptoChat
+# EthereumChat
 
-This is a project made for the Tencent Kepler Plan Challenge 2025. The site is deployed using Tencent EdgeOne Pages, and edge functions were used.
+This is a project made for the Founder Speedrun Hackathon. The site is deployed using Tencent EdgeOne Pages, and edge functions were used.
 
 ## 🌐 Live Demo
 
